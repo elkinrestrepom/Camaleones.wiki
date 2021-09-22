@@ -1,5 +1,5 @@
-El lenguaje HTML
- MÁS CONTENIDO 
+**# El lenguaje HTML por Jorge Moncada**
+ 
 HTML son las siglas de HyperText Markup Language, que puede traducirse como lenguaje de marcas o marcado de hipertexto.
 
 El lenguaje HTML se emplea para crear las páginas web. Es muy fácil ver el código HTML de una página web, la opción exacta cambia de un navegador a otro y también puede cambiar de una versión a otra de un mismo navegador, pero suelen tener un nombre similar:
